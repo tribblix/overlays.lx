@@ -29,7 +29,7 @@ cde|2||
 clang|4||
 cli-tools-extras|14||
 cli-tools|26||
-cloud-clients|16||
+cloud-clients|17||
 cloudsec|28||
 compression-utilities|2||
 core-tribblix|3||
@@ -42,7 +42,7 @@ desktop|1||
 develop-extras|71||
 develop|61||
 dlna|6||
-dmarc|19||
+dmarc|20||
 e19|9||
 ec2-baseline|10||
 ede|1||
@@ -82,7 +82,7 @@ java21|1||
 java25|1||
 java8|48||
 jruby|5||
-jupyter|17||
+jupyter|18||
 kde-games|1||
 kf6|1||
 kitchen-sink|16||
@@ -106,7 +106,7 @@ ocr|8||
 openjdk-build|12||
 openlook|1||
 pandas|10||
-patroni|29||
+patroni|30||
 pelican|8||
 perl-developer|3||
 pidgin|6||
@@ -140,7 +140,7 @@ scikit-image|12||
 scikit-learn|9||
 scipy|8||
 security-extras|3||
-security|46||
+security|47||
 server-manage|8||
 server|3||
 sphinx|15||
@@ -156,7 +156,7 @@ tuxpaint|3||
 usb-network-drivers|2||
 uxplay|4||
 vlc|9||
-webdev|25||
+webdev|26||
 website-generators|1||
 wifi|3||
 wine|6||

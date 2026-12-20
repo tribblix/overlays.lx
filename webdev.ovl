@@ -1,7 +1,8 @@
-VERSION=25
+VERSION=26
 NAME=Some web development utilities
 REQUIRES=cli-tools
 REQUIRES=gimp
 REQUIRES=gtk3
 REQUIRES=httpie
 REQUIRES=httpx
+REQUIRES=httpx2

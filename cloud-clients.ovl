@@ -1,5 +1,6 @@
-VERSION=16
+VERSION=17
 NAME=Clients for interacting with clouds
 REQUIRES=awscli
 REQUIRES=gapi
 REQUIRES=httpx
+REQUIRES=httpx2
