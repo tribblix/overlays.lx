@@ -1,5 +1,5 @@
 NAME=JupyterLab and the Jupyter Notebook
-VERSION=18
+VERSION=19
 REQUIRES=python313
 REQUIRES=httpx
 REQUIRES=httpx2
